@@ -1,0 +1,6 @@
+[
+ {"way": 3350983, "from_m": 0, "to_m": 860, "width": 1.8, "label": "A26 London Road, Southborough - Tonbridge",
+  "source": "aerial photo check 2026-12 (hatched centre with broken boundary along the whole link)"},
+ {"way": 26823056, "from_m": 30, "to_m": 445, "width": 1.5, "label": "A2014 Pembury Road, Tonbridge",
+  "source": "aerial photo check 2026-12"}
+]

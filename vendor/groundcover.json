@@ -1,0 +1,242 @@
+[
+ {
+  "name": "grass_lawn",
+  "class": "GroundCover",
+  "__parent": "vegetation",
+  "Types": [
+   {
+    "billboardUVs": [
+     0,
+     0.138152316,
+     0.493871301,
+     0.366013855
+    ],
+    "clumpExponent": 0,
+    "layer": "tw_grass",
+    "maxClumpCount": 0,
+    "minClumpCount": 0,
+    "probability": 1,
+    "sizeExponent": 2,
+    "sizeMax": 0.4,
+    "sizeMin": 0.2,
+    "windScale": 0.200000003
+   },
+   {
+    "billboardUVs": [
+     0.495833337,
+     0.282059222,
+     0.493750006,
+     0.224190772
+    ],
+    "clumpExponent": 0,
+    "layer": "tw_grass",
+    "maxClumpCount": 0,
+    "minClumpCount": 0,
+    "probability": 0.200000003,
+    "sizeExponent": 0.5,
+    "sizeMax": 0.3,
+    "sizeMin": 0.15,
+    "windScale": 0.200000003
+   },
+   {
+    "billboardUVs": [
+     0,
+     0.574999988,
+     0.489583343,
+     0.425000012
+    ],
+    "clumpExponent": null,
+    "layer": "tw_grass",
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": 0.200000003,
+    "sizeMax": 0.1,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   }
+  ],
+  "dissolveRadius": 40,
+  "material": "tw_grass_cover",
+  "maxElements": 250000,
+  "radius": 60,
+  "reflectScale": 0.100000001,
+  "windTurbulenceFrequency": 0.119999997,
+  "windTurbulenceStrength": 0.100000001
+ },
+ {
+  "name": "grass_field",
+  "class": "GroundCover",
+  "__parent": "vegetation",
+  "Types": [
+   {
+    "billboardUVs": [
+     0,
+     0.138152316,
+     0.493871301,
+     0.366013855
+    ],
+    "clumpExponent": 0,
+    "layer": "tw_field",
+    "maxClumpCount": 0,
+    "minClumpCount": 0,
+    "probability": 1,
+    "sizeExponent": 2,
+    "sizeMax": 0.72,
+    "sizeMin": 0.36,
+    "windScale": 0.200000003
+   },
+   {
+    "billboardUVs": [
+     0.495833337,
+     0.282059222,
+     0.493750006,
+     0.224190772
+    ],
+    "clumpExponent": 0,
+    "layer": "tw_field",
+    "maxClumpCount": 0,
+    "minClumpCount": 0,
+    "probability": 0.200000003,
+    "sizeExponent": 0.5,
+    "sizeMax": 0.54,
+    "sizeMin": 0.27,
+    "windScale": 0.200000003
+   },
+   {
+    "billboardUVs": [
+     0,
+     0.574999988,
+     0.489583343,
+     0.425000012
+    ],
+    "clumpExponent": null,
+    "layer": "tw_field",
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": 0.200000003,
+    "sizeMax": 0.18,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   },
+   {
+    "billboardUVs": null,
+    "clumpExponent": null,
+    "maxClumpCount": null,
+    "minClumpCount": null,
+    "probability": null,
+    "sizeExponent": null,
+    "sizeMax": null,
+    "sizeMin": null,
+    "windScale": null
+   }
+  ],
+  "dissolveRadius": 40,
+  "material": "tw_grass_cover",
+  "maxElements": 350000,
+  "radius": 60,
+  "reflectScale": 0.100000001,
+  "windTurbulenceFrequency": 0.119999997,
+  "windTurbulenceStrength": 0.100000001
+ }
+]

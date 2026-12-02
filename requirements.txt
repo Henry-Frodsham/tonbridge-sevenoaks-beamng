@@ -1,0 +1,9 @@
+numpy
+scipy
+pyproj
+tifffile
+imagecodecs
+scikit-image
+osmium
+shapely>=2.1
+pillow

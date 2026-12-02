@@ -1,0 +1,114 @@
+{
+ "tw_tree_oak_large_a": {
+  "h": 13.17,
+  "w": 9.3
+ },
+ "tw_tree_oak_large_b": {
+  "h": 15.89,
+  "w": 12.2
+ },
+ "tw_tree_oak_large_c": {
+  "h": 14.98,
+  "w": 7.9
+ },
+ "tw_tree_oak_sml_a": {
+  "h": 8.46,
+  "w": 4.1
+ },
+ "tw_tree_oak_sml_b": {
+  "h": 9.5,
+  "w": 4.4
+ },
+ "tw_tree_oak_forest_a": {
+  "h": 15.88,
+  "w": 8.8
+ },
+ "tw_tree_oak_forest_b": {
+  "h": 15.96,
+  "w": 8.4
+ },
+ "tw_tree_oak_bush_a": {
+  "h": 1.26,
+  "w": 0.9
+ },
+ "tw_tree_oak_bush_b": {
+  "h": 4.08,
+  "w": 2.0
+ },
+ "tw_tree_oak_bush_c": {
+  "h": 3.11,
+  "w": 2.8
+ },
+ "tw_tree_beech_large_b": {
+  "h": 21.15,
+  "w": 14.4
+ },
+ "tw_tree_beech_large_c": {
+  "h": 17.43,
+  "w": 10.7
+ },
+ "tw_tree_beech_small_b": {
+  "h": 11.39,
+  "w": 4.2
+ },
+ "tw_tree_beech_small_c": {
+  "h": 9.93,
+  "w": 4.9
+ },
+ "tw_tree_beech_small_d": {
+  "h": 12.2,
+  "w": 7.2
+ },
+ "tw_tree_beech_forest_a": {
+  "h": 20.23,
+  "w": 7.7
+ },
+ "tw_tree_beech_forest_b": {
+  "h": 21.75,
+  "w": 12.2
+ },
+ "tw_tree_beech_bush_b": {
+  "h": 3.25,
+  "w": 2.0
+ },
+ "tw_tree_beech_bush_c": {
+  "h": 3.33,
+  "w": 3.0
+ },
+ "tw_tree_beech_bush_d": {
+  "h": 7.23,
+  "w": 6.7
+ },
+ "tw_tree_aspen_large_a": {
+  "h": 9.97,
+  "w": 4.2
+ },
+ "tw_tree_aspen_large_b": {
+  "h": 10.04,
+  "w": 6.9
+ },
+ "tw_tree_aspen_small_a": {
+  "h": 6.11,
+  "w": 3.5
+ },
+ "tw_tree_aspen_small_b": {
+  "h": 5.96,
+  "w": 2.3
+ },
+ "tw_tree_aspen_small_c": {
+  "h": 7.44,
+  "w": 2.6
+ },
+ "tw_tree_aspen_forest_a": {
+  "h": 15.25,
+  "w": 6.1
+ },
+ "tw_tree_aspen_forest_b": {
+  "h": 18.39,
+  "w": 5.0
+ },
+ "tw_tree_aspen_bush_a": {
+  "h": 2.18,
+  "w": 1.8
+ }
+}

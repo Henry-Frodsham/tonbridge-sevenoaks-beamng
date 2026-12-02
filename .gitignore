@@ -1,0 +1,29 @@
+# --- secrets -------------------------------------------------------------
+mapillary_token.txt
+.env
+
+# --- downloaded / derived data (multi-GB, regenerate with the fetch scripts) ---
+cache/
+cache3/
+
+# --- build output ----------------------------------------------------------
+build/
+*.zip
+*.zip.tmp
+
+# --- logs / debug artefacts --------------------------------------------------
+*.log
+signs_debug.json
+dbg_*.npy
+
+# --- python ------------------------------------------------------------------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- editors / OS --------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
